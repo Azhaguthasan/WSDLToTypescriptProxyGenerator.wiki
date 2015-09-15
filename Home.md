@@ -6,3 +6,5 @@ In future, the proxy client class for invoking the soap services will be added.
 
 Usage:
 WSDLToTypescriptProxy [/o outputFileName] serviceUrl
+
+This package is available under nuget.
